@@ -7,7 +7,7 @@ function App() {
   return (
     <div className="app">
       <Header />
-      <div>
+      <div className="main-content">
         <Sidebar />
       </div>
       <Footer />
